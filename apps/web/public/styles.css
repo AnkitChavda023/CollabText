@@ -1,0 +1,94 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #1f2933;
+  background: #f5f7fa;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #d9e2ec;
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+label {
+  font-size: 0.85rem;
+}
+
+input {
+  width: 110px;
+  padding: 4px 6px;
+}
+
+#status {
+  margin-left: auto;
+  font-size: 0.85rem;
+  padding: 2px 10px;
+  border-radius: 10px;
+  background: #e4e7eb;
+}
+
+#status[data-state="online"] {
+  background: #c6f7e2;
+}
+
+#status[data-state="offline"],
+#status[data-state="unauthorized"] {
+  background: #ffe3e3;
+}
+
+main {
+  display: flex;
+  gap: 16px;
+  padding: 16px 20px;
+}
+
+textarea {
+  flex: 1;
+  min-height: 70vh;
+  padding: 12px;
+  font: 1rem/1.5 ui-monospace, monospace;
+  border: 1px solid #d9e2ec;
+  border-radius: 6px;
+  resize: vertical;
+}
+
+aside {
+  width: 220px;
+}
+
+aside h2 {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 640px) {
+  main {
+    flex-direction: column;
+  }
+
+  aside {
+    width: auto;
+  }
+}

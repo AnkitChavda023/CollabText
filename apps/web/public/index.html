@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CollabText</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>CollabText</h1>
+      <form id="connect-form" onsubmit="return false">
+        <label>Room <input id="room" maxlength="64" /></label>
+        <label>Name <input id="name" maxlength="40" /></label>
+        <label>Token <input id="token" type="password" autocomplete="off" /></label>
+        <button id="connect" type="button">Connect</button>
+      </form>
+      <span id="status" data-state="connecting">Connecting...</span>
+    </header>
+    <main>
+      <textarea id="editor" spellcheck="false" placeholder="Start typing..."></textarea>
+      <aside>
+        <h2>People</h2>
+        <ul id="presence"></ul>
+      </aside>
+    </main>
+    <script type="module" src="/dist/apps/web/src/main.js"></script>
+  </body>
+</html>
